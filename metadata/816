@@ -1,0 +1,16 @@
+{
+  "name": "Underground Apes #816",
+  "description": "2,222 apes run the underground. 5 classes. 9 districts. Free mint on Robinhood Chain.",
+  "image": "https://undergroundapes.github.io/underground-apes/images/characters/06-spray-graffiti.webp",
+  "external_url": "https://muse.ai/s/underground-apes-xut6xwu6xytx0txe/j3O4Ahbe0rj8OMyS3dlfELf0M7_XNjxmSQf2rlBY4PQ",
+  "attributes": [
+    {
+      "trait_type": "Character",
+      "value": "Spray"
+    },
+    {
+      "trait_type": "Role",
+      "value": "Graffiti"
+    }
+  ]
+}
